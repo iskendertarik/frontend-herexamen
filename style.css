@@ -1,0 +1,269 @@
+:root {
+  --primary-color: #e1b833;
+  --background-color: #0b0b0b;
+  --text-color: #e1ff00;
+  --hover-color: #aaff00;
+  --card-bg: #111;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: var(--text-color);
+  background: url('images/images:background-tools.jpg') no-repeat center center fixed;
+  background-size: cover;
+  line-height: 1.6;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+header {
+  background-color: #111;
+  color: var(--primary-color);
+  padding: 1.5em 0;
+  text-align: center;
+  font-size: 1.7em;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  margin-top: 1em;
+  flex-wrap: wrap;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5em;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-size: 1.1em;
+  font-weight: 600;
+  padding: 0.3em 0.8em;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+  color: var(--hover-color);
+  border-bottom: 2px solid var(--primary-color);
+}
+
+main {
+  max-width: 1000px;
+  margin: 3em auto;
+  padding: 2em;
+  text-align: center;
+}
+
+h1, h2 {
+  color: var(--primary-color);
+  margin: 1em 0;
+}
+
+p {
+  font-size: 1.1em;
+  color: #ffffff;
+  margin: 1em 0;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 1em;
+  background-color: #111;
+  color: var(--primary-color);
+  font-size: 1em;
+  font-weight: 500;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  letter-spacing: 0.5px;
+}
+
+.social-media {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  margin-top: 1em;
+}
+
+.social-media a {
+  color: var(--primary-color);
+  font-size: 1.8em;
+  transition: color 0.3s ease;
+}
+
+.social-media a:hover {
+  color: var(--hover-color);
+}
+
+.card {
+  background-color: var(--card-bg);
+  padding: 2rem;
+  border-radius: 15px;
+  max-width: 700px;
+  width: 90%;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  margin: 2rem auto;
+}
+
+.card h3, .card h2 {
+  color: #ffd700;
+  text-align: center;
+}
+
+.card p {
+  font-size: 1em; 
+  color: #ccc;
+  text-align: justify;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #0d0d0d;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 1em;
+  margin-bottom: 1em;
+  border: none;
+  border-radius: 8px;
+  background-color: #222;
+  color: var(--text-color);
+}
+
+input[type="submit"] {
+  background-color: var(--primary-color);
+  color: #000;
+  padding: 0.8em 1.5em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #f0c93d;
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    font-size: 1.4em;
+    padding: 1em 0;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+  }
+
+  main {
+    padding: 1em;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+
+  footer {
+    font-size: 0.9em;
+    padding: 0.5em;
+  }
+}
+.horloge-section {
+  background-color: #0d0d0d;
+  padding: 2rem 1rem;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.filter-button {
+  padding: 0.5rem 1rem;
+  background-color: #222;
+  border: 2px solid var(--ana-renk);
+  color: var(--ana-renk);
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.filter-button:hover,
+.filter-button.active {
+  background-color: var(--ana-renk);
+  color: black;
+}
+
+.description {
+  font-size: 0.9em;
+  color: #bbb;
+  margin-top: 0.5em;
+}
+
+.more-info-btn {
+  display: inline-block;
+  margin-top: 1em;
+  padding: 0.5em 1em;
+  background-color: var(--ana-renk);
+  color: black;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.more-info-btn:hover {
+  background-color: #f1c93d;
+}
